@@ -8,7 +8,7 @@
 
   - [Requirements](https://github.com/romantech/Birth-Wiki-client/wiki/Requirements)
   - [Wireframe](https://github.com/romantech/Birth-Wiki-client/wiki/Wireframe)
-  - [FlowChart](https://github.com/romantech/Birth-Wiki-client/wiki/Workflow)
+  - [FlowChart](https://github.com/romantech/Birth-Wiki-client/wiki/FlowChart)
   - [DB schema](https://github.com/romantech/Birth-Wiki-client/wiki/DB-schema)
   - [API](https://github.com/romantech/Birth-Wiki-client/wiki/API)
 
