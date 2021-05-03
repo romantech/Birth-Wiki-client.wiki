@@ -1,5 +1,5 @@
   
-### 🔗 프로젝트 소개 [노션 링크](https://bit.ly/3voSkdW)  
+## 🔗 프로젝트 소개 [노션 링크](https://bit.ly/3voSkdW)  
 
 ### 김재우
 - Role: Team Leader
