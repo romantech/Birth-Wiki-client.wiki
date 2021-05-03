@@ -6,7 +6,7 @@
 
 - 기획
 
-  - [Requirements](https://github.com/romantech/what-happend-the-day-client/wiki/Requirements)
+  - [Requirements](https://github.com/romantech/Birth-Wiki-client/wiki/Requirements)
   - [Wireframe](https://github.com/romantech/Birth-Wiki-client/wiki/Wireframe)
   - [FlowChart](https://github.com/romantech/Birth-Wiki-client/wiki/Workflow)
   - [DB schema](https://github.com/romantech/Birth-Wiki-client/wiki/DB-schema)
