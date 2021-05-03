@@ -1,3 +1,5 @@
+![Birth Wiki_Main Screenshot](https://user-images.githubusercontent.com/8604840/116859925-b5ea2100-ac3b-11eb-9919-c641aa187b1d.png)
+
 내 생일에 어떤 일이 있었는지 궁금하지 않으신가요?  
 [Birth Wiki](https://birthwiki.space)에서 확인할 수 있습니다. 
 
@@ -21,8 +23,6 @@
 > _한남대교 완공·개통_  
 > _인터넷 익스플로러 9 출시_  
 > _등..._
-
-![Birth Wiki_Main Screenshot](https://user-images.githubusercontent.com/8604840/116859925-b5ea2100-ac3b-11eb-9919-c641aa187b1d.png)
 
 ---
 
